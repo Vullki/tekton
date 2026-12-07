@@ -1,5 +1,7 @@
 # Tekton
 
+![Tekton: rough idea in, build-ready prompt out](docs/images/tekton-banner.jpg)
+
 An agent skill that turns a rough idea, a feature request, or scattered notes into one copy-ready prompt for an AI coding tool: Claude Code, Codex, Cursor, Windsurf, Copilot, Lovable, Bolt, v0, Replit Agent, or a chat model.
 
 The receiving agent never sees your conversation, so the prompt has to carry everything: what to build, what not to build, and how to prove it's done.
