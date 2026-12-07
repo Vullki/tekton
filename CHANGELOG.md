@@ -54,6 +54,11 @@ All notable changes to this skill. Format: [Keep a Changelog](https://keepachang
 - Eval run on 2026-12-07 (Sonnet, one run per case): round 1 new 30/31 vs old 29/31; round 2 with a stricter checklist, new 26/26 vs old 21/26. Brainstorming rounds 3 and 4: new 35/35 vs the pre-brainstorm version 26/35. Details in `evals/results-2026-12-07.md`.
 - Loading check (headless Opus 5.5, one run per query): 18/18 after fixing one test query that held a placeholder instead of notes. Not yet checked on other models or in a crowded skill list.
 
+### Released
+- GitHub release [v1.1.0](https://github.com/Vullki/tekton/releases/tag/v1.1.0) on 2026-12-07 with `tekton.zip` (15,173 bytes, SHA-256 `bf4a5cf895bdd9d87fa625230cbbb088f3c506c23f90d7f8ab931d542c56c189`; the uploaded file was checked against the local build).
+- Listed on [vullki.com](https://vullki.com/#tools) as the top "Just released" tool on 2026-12-07.
+- [Product Hunt launch](https://www.producthunt.com/posts/tekton-2) scheduled for 2026-12-13, 00:01 Pacific.
+
 ## [1.0.0] - 2026-10-18
 
 ### Added
