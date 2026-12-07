@@ -2,7 +2,7 @@
 
 All notable changes to this skill. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [SemVer](https://semver.org/).
 
-## [1.1.0] - Unreleased
+## [1.1.0] - 2026-12-07
 
 ### Changed
 - Renamed to **Tekton** (skill name `tekton`). It was `idea-to-coder-prompt`.
