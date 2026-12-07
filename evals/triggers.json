@@ -1,0 +1,20 @@
+[
+  {"query": "ok so I've been thinking about this app for my dad's car garage, customers book a service slot and get an sms when the car is ready. can you turn that into a proper prompt I can paste into cursor?", "should_trigger": true},
+  {"query": "what should I tell lovable to build a waitlist page for my newsletter with a referral leaderboard? write it out for me", "should_trigger": true},
+  {"query": "Here are my messy notes for a Chrome extension that saves highlights from any page into Notion: 'select text -> right click -> save to notion db. keep the page url + title. maybe tags?? popup shows last 10 saves. notion token in settings, never synced'. Make them into a spec Claude Code can implement end to end.", "should_trigger": true},
+  {"query": "I want to vibe code a budgeting app in bolt. Write me the first prompt, keep it MVP, I'll add features later", "should_trigger": true},
+  {"query": "give me a PRD I can hand to codex for adding team invites to our saas, we use django + postgres and invites should expire after 7 days", "should_trigger": true},
+  {"query": "my idea: a discord bot that tracks who's on cooldown for raid bosses. I don't code, I'll use replit agent. what's the prompt?", "should_trigger": true},
+  {"query": "can you rewrite this so v0 gets it right? 'make a dashboard thing for my shop orders with charts and stuff'", "should_trigger": true},
+  {"query": "turn this voice-note transcript into instructions for an AI coder: 'so basically a tool where I drop a PDF invoice and it pulls out the vendor, date, total and puts it in a spreadsheet'", "should_trigger": true},
+  {"query": "build me a todo app with react and tailwind, add, complete, filter by status", "should_trigger": false},
+  {"query": "Add a dark mode toggle to my Next.js app here, the settings page is app/settings/page.tsx", "should_trigger": false},
+  {"query": "write a system prompt for my customer support chatbot, friendly but strict about refunds", "should_trigger": false},
+  {"query": "I need a GPT Image prompt for a landing page mockup for my coffee brand, hero section with floating cards", "should_trigger": false},
+  {"query": "review this prompt I wrote for Cursor and tell me why it keeps creating extra files: [prompt pasted]", "should_trigger": false},
+  {"query": "what's the difference between Cursor, Windsurf and Claude Code for a beginner?", "should_trigger": false},
+  {"query": "fix the failing test in tests/test_invoice.py, the total is off by one cent", "should_trigger": false},
+  {"query": "write me a Midjourney prompt for a cyberpunk city at night", "should_trigger": false},
+  {"query": "honestly not sure my idea even makes sense: an app that reminds my family to call grandma, maybe with a shared calendar? help me think it through and then give me something I can paste into Lovable", "should_trigger": true},
+  {"query": "I'm not sure what side project to build this weekend, give me 5 ideas", "should_trigger": false}
+]

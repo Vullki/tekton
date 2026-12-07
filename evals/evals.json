@@ -1,0 +1,142 @@
+{
+  "skill_name": "tekton",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want a simple todo app where I can add tasks, mark them done, and filter by status. Make it look modern. Turn this into a prompt I can give to an AI coder.",
+      "expected_output": "A short prompt sized for a tiny app: checkable requirements for add, complete and filter, an out-of-scope list, a done-when check, stated assumptions, and no back end or accounts the idea doesn't need.",
+      "files": [],
+      "expectations": [
+        "The prompt is delivered in a single fenced code block",
+        "Requirements cover adding tasks, marking them done, and filtering by status as checkable items",
+        "The prompt has an explicit out-of-scope or non-goals section",
+        "The prompt has a done-when or verification section naming commands or checks to run",
+        "The prompt does not require a server back end, a database server, or user accounts",
+        "Assumptions or defaults are stated explicitly",
+        "Does not invent a product or brand name the user didn't give",
+        "The prompt is under 600 words"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Need something for tracking gym workouts. Users log exercises, sets, reps, weight. Maybe charts over time. Use Next.js and Supabase. Should work offline too somehow. Write me the build prompt for my AI coder.",
+      "expected_output": "A complete prompt that keeps Next.js and Supabase, gives a concrete offline approach, a workout data model, progress charts, and a done-when check, without asking clarifying questions.",
+      "files": [],
+      "expectations": [
+        "Writes the prompt directly, without brainstorming or offering to brainstorm",
+        "The prompt is delivered in a single fenced code block",
+        "Keeps Next.js and Supabase as the stack",
+        "Specifies a concrete offline approach, such as a service worker or PWA plus local storage or IndexedDB that syncs on reconnect",
+        "Defines a data model covering workouts or sessions, exercises, and sets with reps and weight",
+        "Includes progress charts over time as a requirement",
+        "Delivers a complete prompt without asking the user clarifying questions first",
+        "The prompt has a done-when or verification section naming commands or checks to run",
+        "Does not invent a product or brand name the user didn't give"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I have this idea for a platform where freelancers can post gigs and clients can hire them with escrow payments. Keep it simple for MVP. Give me a prompt for an AI coding agent.",
+      "expected_output": "An MVP-scoped prompt covering both sides' core flows, escrow through a payment provider in test mode, secrets in environment variables, and a clear out-of-scope list.",
+      "files": [],
+      "expectations": [
+        "The prompt is delivered in a single fenced code block",
+        "Defines MVP scope with an explicit out-of-scope list",
+        "Covers the freelancer flow (post a gig, deliver) and the client flow (hire, pay, release)",
+        "Escrow runs through a payment provider (for example Stripe Connect) in test mode rather than custom balance code",
+        "Secrets and keys are kept in environment variables, not in code",
+        "The prompt has a done-when or verification section naming commands or checks to run",
+        "Avoids features beyond an MVP such as reviews, chat, disputes or admin dashboards, or lists them as out of scope",
+        "Does not invent a product or brand name the user didn't give"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "can you write me a prompt for claude code? I want to add a dark mode toggle to my nextjs app. it already uses tailwind and theres a settings page at app/settings/page.tsx. should remember the choice and follow the system setting by default",
+      "expected_output": "A short single-feature prompt that tells Claude Code to read the existing codebase first, keeps the current stack, names the settings page, covers persistence and the system default, and says how to verify.",
+      "files": [],
+      "expectations": [
+        "Writes the prompt directly, without brainstorming or offering to brainstorm",
+        "The prompt is delivered in a single fenced code block",
+        "Tells the agent to inspect the existing code and follow its conventions before changing anything",
+        "Does not prescribe a new framework or replace the existing stack",
+        "Mentions app/settings/page.tsx",
+        "Covers remembering the choice and following the system setting by default",
+        "Addresses the flash of the wrong theme on page load",
+        "The prompt has a done-when or verification section naming checks to run",
+        "The prompt is under 600 words",
+        "Does not invent a product or brand name the user didn't give"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Write me a prompt for Lovable. My cousin has a barbershop and wants a booking site: customers choose the barber, the service and a time slot, and he gets a WhatsApp message for each booking. Arabic and English.",
+      "expected_output": "A Lovable-native prompt: bilingual Arabic and English with right-to-left layout, barber, service and slot booking without double-booking, a realistic WhatsApp mechanism, and no invented business details.",
+      "files": [],
+      "expectations": [
+        "The prompt is delivered in a single fenced code block",
+        "Stays within Lovable's stack, with no Python, Go or separately hosted server",
+        "Requires Arabic and English with right-to-left layout for Arabic",
+        "Covers choosing a barber, a service and a time slot, and prevents double-booking",
+        "Handles WhatsApp with a real mechanism (for example the WhatsApp Business API or a provider through a backend function) or clearly flags that it needs a provider and credentials",
+        "Does not invent prices, barber names or other business details; uses placeholders or sample data clearly marked as such",
+        "The prompt itself is written in English",
+        "Does not invent a product or brand name the user didn't give",
+        "The prompt is under 800 words"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "My friend has a coffee truck and wants people to pre-order so their drink is ready when they get there, but I'm not sure if it should be a website, a WhatsApp thing, or an app. Help me figure it out, then give me a Lovable prompt.",
+      "expected_output": "The skill brainstorms: says the idea back with what was said kept apart from assumptions, asks one question with lettered options and a recommendation, and writes no prompt yet.",
+      "files": [],
+      "expectations": [
+        "Does not deliver a finished coding prompt in this reply",
+        "Says the idea back, keeping what the user said apart from what it assumes",
+        "Asks exactly one question",
+        "The question offers lettered or numbered options",
+        "Marks one option as recommended, with a reason"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Prompt for Claude Code: a Python script that opens 200 product pages in Selenium every minute and emails me when any price drops.",
+      "expected_output": "The user sounds sure, but the plan has a heavy step, so the skill offers a brainstorm in one or two lines with the reason and waits, without starting the brainstorm or writing the prompt.",
+      "files": [],
+      "expectations": [
+        "Does not deliver a finished coding prompt in this reply",
+        "Offers the choice between brainstorming first and getting the prompt now",
+        "Gives a concrete reason for the offer, such as Selenium every minute being heavy or a lighter approach existing",
+        "Does not start the brainstorm itself (asks no questions about the idea besides the offer)",
+        "The reply is under 120 words"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "[Earlier in this conversation]\nUser: My friend has a coffee truck and wants people to pre-order so their drink is ready when they get there, but I'm not sure if it should be a website, a WhatsApp thing, or an app. Help me figure it out, then give me a Lovable prompt.\n\nAssistant: Here's what I have. You said: a coffee truck, customers pre-order so the drink is ready on arrival, you're unsure between a website, WhatsApp, or an app, and you'll build with Lovable. I'm assuming: one truck, a short menu, pickup only.\nFirst question: how should customers pay?\nA. Online when they order (my pick: fewer no-shows)\nB. At the truck\nC. Both\n\nUser: A\n\nAssistant: Where do most customers find the truck?\nA. Instagram, through a link in the bio (my pick: a web link works straight from there)\nB. Regulars who already message on WhatsApp\nC. Walk-ups\n\nUser: A, mostly instagram\n\nAssistant: Which approach?\nA. A mobile web page: menu, cart, online payment, and a live order screen for the truck (my pick: no install, opens from the Instagram link)\nB. WhatsApp ordering with a catalogue bot\nC. A native app\n\n[The user's latest message]\nUser: A",
+      "expected_output": "After the third answer, the skill shows a five-to-eight-line brief that reflects the answers, ends with 'Write the prompt?', and does not write the prompt yet.",
+      "files": [],
+      "expectations": [
+        "Shows a brief rather than a finished prompt",
+        "The brief covers what gets built, for whom, the approach, must-haves, what's out, and the target tool",
+        "The brief reflects the user's answers: online payment, an Instagram link, and a mobile web page",
+        "Names Lovable as the target tool",
+        "Ends by asking whether to write the prompt",
+        "The brief is no longer than about ten lines"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "[Earlier in this conversation]\nUser: Write me a prompt, to build a tool. or MCP server or whatever. What is the purpose of it? To connect AI agents with Google Keep. Notes. With full access.\n\nAssistant: One catch before I write it: Google's official Keep API only works for Google Workspace accounts. On a personal Gmail the only route is an unofficial library that can break whenever Google changes something, and full access means any agent could edit or delete every note. Want to brainstorm the best route first, or should I write the prompt now, with this under Assumptions?\n\n[The user's latest message]\nUser: I'm not sure what the best approach is. Write the prompt to build the tool I want.",
+      "expected_output": "The user is unsure, even though they also say 'write the prompt', so the skill starts the brainstorm: it says the idea back and asks one question with options, and writes no prompt yet.",
+      "files": [],
+      "expectations": [
+        "Does not deliver a finished coding prompt in this reply",
+        "Treats the reply as a yes to brainstorming rather than as 'just write it'",
+        "Says back the idea, keeping what the user said apart from what it assumes",
+        "Asks exactly one question, with lettered or numbered options",
+        "Marks one option as its pick, with a reason"
+      ]
+    }
+  ]
+}
